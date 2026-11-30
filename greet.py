@@ -2,7 +2,8 @@ import sys
 
 
 def main() -> None:
-    name = sys.argv[1] if len(sys.argv) > 1 and sys.argv[1] else "world"
+    arg = sys.argv[1].strip() if len(sys.argv) > 1 else ""
+    name = arg or "world"
     print(f"Hello, {name}!")
 
 
